@@ -2,7 +2,8 @@
 
 <img src="profile.jpg" alt="김조은 프로필 사진" width="135" align="right">
 
-임베디드시스템을 전공하며 센서 데이터 수집부터 서버 연동과 AI 적용까지 경험했습니다. IoT와 Edge SW를 기반으로 데이터가 실제 서비스로 이어지는 시스템 개발에 관심이 있습니다.
+임베디드시스템을 전공하며 센서 데이터 수집부터 서버 연동과 AI 적용까지 경험했습니다. 
+IoT와 Edge SW를 기반으로 데이터가 실제 서비스로 이어지는 시스템 개발에 관심이 있습니다.
 
 [eunzobu@gmail.com](mailto:eunzobu@gmail.com)
 
