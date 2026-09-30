@@ -19,6 +19,21 @@ IoT와 Edge SW를 기반으로 데이터가 실제 서비스로 이어지는 시
 | [UAV Predictive RTH](https://github.com/eunzobu/uav-predictive-rth) | 위치와 잔여 에너지를 고려한 귀환 판단 연구. MATLAB 시뮬레이션으로 고정 임계값 방식과 비교했습니다. |
 | [LG Aimers](https://github.com/eunzobu/lg-aimers) | 7기에서 수요예측 실험과 협업을 이끌었습니다. 검증 결과에 따라 요일 가중치 가설을 수정했습니다. |
 
+## 프로젝트 사진
+
+<table>
+<tr>
+<td align="center"><a href="https://github.com/eunzobu/airis-reagent-system"><img src="https://raw.githubusercontent.com/eunzobu/airis-reagent-system/main/airis-device.jpg" alt="AIRIS 실제 제작 장치" height="180"></a><br><a href="https://github.com/eunzobu/airis-reagent-system">AIRIS</a><br>6개 슬롯 시약 검사 장치와 제어 화면</td>
+<td align="center"><a href="https://github.com/eunzobu/smart-reefer-container"><img src="https://raw.githubusercontent.com/eunzobu/smart-reefer-container/main/reefer-prototype.jpg" alt="리퍼컨테이너 실제 프로토타입" height="180"></a><br><a href="https://github.com/eunzobu/smart-reefer-container">AI 기반 리퍼컨테이너</a><br>환경 센서와 자동 제어 프로토타입</td>
+</tr>
+<tr>
+<td align="center"><a href="https://github.com/eunzobu/digital-bak-game"><img src="https://raw.githubusercontent.com/eunzobu/digital-bak-game/main/bak-device.jpg" alt="Digital 박 터뜨리기 LED 장치" height="180"></a><br><a href="https://github.com/eunzobu/digital-bak-game">Digital 박 터뜨리기</a><br>MCU와 Edge AI를 연결한 경기 장치</td>
+<td align="center"><a href="https://github.com/eunzobu/uav-predictive-rth"><img src="https://raw.githubusercontent.com/eunzobu/uav-predictive-rth/main/rth-margin.png" alt="UAV Safety Margin 시뮬레이션 결과" height="180"></a><br><a href="https://github.com/eunzobu/uav-predictive-rth">UAV Predictive RTH</a><br>귀환 판단 시뮬레이션의 원본 그래프</td>
+</tr>
+</table>
+
+각 프로젝트에서 실제 사진, 시스템 구조, 담당 역할과 문제 해결 과정을 확인할 수 있습니다.
+
 ## 관심 분야
 
 IoT / Edge SW / Server / System Integration / Cloud / AI / Data
